@@ -1,0 +1,6 @@
+{
+  "name": "Nay Oo Linn Portfolio",
+  "description": "Interactive mobile developer portfolio and simulators for Nay Oo Linn, Senior Mobile Application Developer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
